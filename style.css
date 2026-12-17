@@ -1,0 +1,110 @@
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f7f5;
+    color: #26352e;
+}
+
+.header {
+    background-color: #176b55;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.product-icon {
+    font-size: 40px;
+}
+
+.price {
+    color: #176b55;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.counter {
+    margin: 12px;
+}
+
+button {
+    background-color: #176b55;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0e4c3c;
+}
+
+.order-box, .form-box {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.order-box p {
+    margin: 12px 0;
+}
+
+.form-box label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+.form-box button {
+    margin-top: 18px;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #176b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+

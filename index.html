@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🥪 Fast food</h1>
+        <p>O'zingizga yoqqan mahsulotlarni tanlang!</p>
+        <p>Hozirgi vaqt: <span id="clock">00:00:00</span></p>
+    </header>
+
+    <main class="container">
+
+        <h2>Mahsulotlar</h2>
+
+        <div id="products" class="products">
+
+            <div class="product-card">
+                <div class="product-icon">🍔</div>
+                <h3>Gamburger</h3>
+                <p class="price">18000</p>
+
+                <div class="counter">
+                    <button class="minus">-</button>
+                    <span class="count">0</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p>Jami: <span class="item-total">0</span></p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🥪</div>
+                <h3>Sendvich</h3>
+                <p class="price">12000</p>
+
+                <div class="counter">
+                    <button class="minus">-</button>
+                    <span class="count">0</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p>Jami: <span class="item-total">0</span></p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🍕</div>
+                <h3>Pizza</h3>
+                <p class="price">15000</p>
+
+                <div class="counter">
+                    <button class="minus">-</button>
+                    <span class="count">0</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p>Jami: <span class="item-total">0</span></p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🧃</div>
+                <h3>Sharbat</h3>
+                <p class="price">7000</p>
+
+                <div class="counter">
+                    <button class="minus">-</button>
+                    <span class="count">0</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p>Jami: <span class="item-total">0</span></p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">💧</div>
+                <h3>Suv</h3>
+                <p class="price">4000</p>
+
+                <div class="counter">
+                    <button class="minus">-</button>
+                    <span class="count">0</span>
+                    <button class="plus">+</button>
+                </div>
+
+                <p>Jami: <span class="item-total">0</span></p>
+            </div>
+
+        </div>
+
+        <div class="order-box">
+            <h2>Buyurtma xulosasi</h2>
+
+            <p>Jami: <strong id="subtotal">0</strong></p>
+
+            <p>Chegirma: <strong id="discount">0</strong></p>
+
+            <h3>To'lanadi: <strong id="total">0</strong></h3>
+        </div>
+
+        <div class="form-box">
+            <h2>Buyurtma berish</h2>
+
+            <form id="order-form">
+
+                <label>Ismingiz</label>
+                <input type="text" id="customer-name"
+                       placeholder="Ismingizni kiriting">
+
+                <label>Telefon raqamingiz</label>
+                <input type="tel" id="customer-phone"
+                       placeholder="+998 90 123 45 67">
+
+                <button type="submit">Buyurtmani yuborish</button>
+
+            </form>
+
+            <p id="message"></p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>2026 Maktab bufeti</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
